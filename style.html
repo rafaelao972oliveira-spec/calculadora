@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora interativa</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        
+    <div class="calculadora">
+        <input type="text" id="visor" readonly>
+        <div class="botoes">
+             <button onclick="limpar()"id="limpar">C</button>
+             <button onclick="inserir('1')" id="1">1</button>
+             <button onclick="inserir('2')" id="2">2</button>
+             <button onclick="inserir('3')" id="3">3</button> 
+           
+             <button onclick="inserir('4')" id="4">4</button>
+            <button onclick="inserir('5')" id="5">5</button> 
+             <button onclick="inserir('6')" id="6">6</button>
+             <button onclick="inserir('7')" id="7">7</button>
+           
+           
+             <button onclick="inserir('8')" id="8">8</button>
+             <button onclick="inserir('9')" id="9">9</button>
+             <button onclick="inserir('0')" id="0">0</button>
+          
+             <button onclick="selecionarOperaçao('add')" id="add">+</button>
+             <button onclick="selecionarOperaçao('sub')" id="sub">-</button>
+             <button onclick="selecionarOperaçao('mul')" id="mul">*</button>
+             <button onclick="selecionarOperaçao('div')" id="div">/</button>
+            
+                <button type="button" onclick="calcular()">Calcular</button>
+        </div>
+    <div id="resultado"></div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+    </body>
+</html>
